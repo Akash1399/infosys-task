@@ -1,0 +1,17 @@
+.dropdown-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 6px;
+}
+.category-input {
+    width: 100%;
+  border: 1px solid gray;
+  border-radius: 5px 0 0 5px;
+  padding: 10px 10px;
+  color: gray;
+}
+.category-input:focus {
+  outline: none;
+}

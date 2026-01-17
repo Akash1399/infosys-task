@@ -1,0 +1,37 @@
+.text-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 6px;
+}
+.input-label{
+    color: black;
+}
+.search-wrapper {
+  width: 100%;
+  display: flex;
+  position: relative;
+  align-items: center;
+  border: 1px solid gray;
+  border-radius: 5px ;
+  overflow: hidden;
+  padding: 0;
+  background-color: white;
+}
+.search-input {
+  width: 80%;
+  border: none;
+  padding: 10px 10px;
+  height: 100% !important;
+  color: gray;
+}
+.search-input:focus {
+  outline: none;
+}
+.search-icon {
+  position: absolute;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+}

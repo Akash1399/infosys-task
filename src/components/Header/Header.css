@@ -1,0 +1,39 @@
+.header {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid lightskyblue;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.logo-text {
+  font-size: 24px;
+  font-weight: 500;
+}
+.header-input-wrapper {
+  display: flex;
+  align-items: center;
+}
+.header-input-wrapper:first-child.category-input {
+  border-right: none;
+}
+.header-input-wrapper:last-child.search-wrapper {
+  border-radius: 0 5px 5px 0;
+}
+
+.profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bell-icon {
+  width: 48px;
+  height: 24px;
+}
+.profile-icon {
+  width: 40px;
+  height: 24px;
+}

@@ -1,0 +1,17 @@
+.side-nav{
+    height: calc(100vh - 60px);
+    width: 60px;
+    padding: 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #3A6CE9;
+    gap:40px
+}
+
+.side-nav-icon{
+    width:18px;
+    height:22px;
+    cursor: pointer;
+}
