@@ -10,7 +10,7 @@ I have also crated a folder called form inputs this folder contains all the form
 
 all the file have their own css file where I have written all the CSS
 
-
+I have used font-awesome library for the fonts
 
 <!--  -->
 the command to run the project is npm start
